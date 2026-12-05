@@ -18,13 +18,13 @@
 ---
 
 ## Project Overview
-This project analyzes electricity consumption and generation across U.S. states to understand the main factors that influence electricity demand and the differences in electricity production between states. Using publicly available datasets, the project will combine electricity, population, economic, climate, generation, and energy-source data to identify patterns and relationships.
+This project analyzes electricity consumption and generation across U.S. states to understand the main factors that influence electricity demand and the differences in electricity production between states. Using publicly available datasets, the project will combine electricity, population, economic, generation, and energy-source data to identify patterns and relationships.
 
 ---
 
 ## Project Objectives
 - Analyze and compare electricity consumption across U.S. states and identify states with the highest total and per-capita consumption.
-- Investigate the main factors associated with electricity demand, including population, GDP, industrial activity, electricity prices, and climate conditions.
+- Investigate the main factors associated with electricity demand, including population, GDP, industrial activity and electricity prices.
 - Analyze electricity generation by energy source and compare generation capacity with actual electricity production.
 
 - Compare electricity generation with consumption to identify states that generate more electricity than they consume and states that depend more heavily on external electricity supply.
